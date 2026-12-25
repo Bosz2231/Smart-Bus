@@ -70,4 +70,3 @@ Collaboratively developed by all team members (no fixed role split):
 - Known limitations include reliance on global state and strict text-file formatting assumptions typical of an introductory C project.
 - Build artifacts (such as `.o` files or binaries) and sample/mock `.txt` files are kept as-is for reference.
 - Staff credentials and system limits are defined as macros in `All_Function.h`, and passwords/file parsing remain simplified for coursework scope.
-````
